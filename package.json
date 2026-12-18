@@ -1,0 +1,32 @@
+{
+  "name": "ai-workflow-mcp-demo",
+  "version": "1.0.0",
+  "description": "Production-grade AI document intake pipeline, HMAC-verified webhook server, and MCP server (TypeScript + Zod).",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "demo": "npm run build && node dist/demo.js",
+    "mcp": "npm run build && node dist/mcp-server.js",
+    "webhook": "npm run build && node dist/webhook-server.js",
+    "test": "npm run build && node --test tests/*.test.ts"
+  },
+  "keywords": [
+    "mcp",
+    "ai-workflow",
+    "automation",
+    "webhooks",
+    "typescript",
+    "zod"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

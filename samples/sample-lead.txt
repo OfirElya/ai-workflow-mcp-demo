@@ -1,0 +1,7 @@
+From: Daniel Cohen <daniel@acme-ops.example.com>
+Company: Acme Ops
+Subject: Urgent: Stripe webhook 400 error on our Lovable app
+
+Hey! We built an MVP in Lovable + Supabase, and checkout works in test mode,
+but Stripe webhooks fail with HTTP 400 in production right before our launch this week.
+Budget: $250 fixed price. Can you take a look and help us ship cleanly?

@@ -1,0 +1,9 @@
+Vendor: Northwind Cloud Infrastructure LLC
+From: Maya Levi <billing@northwindcloud.example.com>
+Subject: Invoice #INV-2026-418 — December Hosting & Storage
+Due Date: 2026-12-30
+
+Hi team,
+Please find attached Invoice #INV-2026-418 for December cloud hosting and backup storage.
+Total Balance Due: $1,240.50 USD (Net 15).
+Please confirm receipt and schedule payment before the due date to avoid late fees.
